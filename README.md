@@ -1,3 +1,7 @@
+IPL_First_Inings_Prediction
+
+
+
 About
 
 This project predicts the first-innings score in IPL matches using ball-by-ball data. The dataset contained around 76,000 deliveries, and I applied regression models to estimate the final score.
